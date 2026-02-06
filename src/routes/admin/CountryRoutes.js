@@ -1,0 +1,10 @@
+const express = require("express");
+const router = express.Router();
+const CountryController = require('../../controllers/CountryController');
+router.post("/", CountryController.createCountry);
+router.get("/", CountryController.getCountries);
+router.get("/filter-with-pagination", CountryController.getCountriesFilterWithPagination);
+router.get("/:id", CountryController.getCountry);
+router.put("/:id", CountryController.updateCountry);
+router.delete("/:id", CountryController.deleteCountry);
+module.exports = router;

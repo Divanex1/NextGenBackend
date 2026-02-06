@@ -1,0 +1,10 @@
+const express = require("express");
+const router = express.Router();
+const CityController = require('../../controllers/CityController');
+router.post("/", CityController.createCity);
+router.get("/", CityController.getCities);
+router.get("/filter-with-pagination", CityController.getCitieswithFilter);
+router.get("/:id", CityController.getCity);
+router.put("/:id", CityController.updateCity);
+router.delete("/:id", CityController.deleteCity);
+module.exports = router;

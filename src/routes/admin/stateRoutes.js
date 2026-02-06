@@ -1,0 +1,10 @@
+const express = require("express");
+const router = express.Router();
+const StateController = require('../../controllers/StateController');
+router.post("/", StateController.createState);
+router.get("/", StateController.getStates);
+router.get("/filter-with-pagination", StateController.getStatesfilterWithPagination);
+router.get("/:id", StateController.getState);
+router.put("/:id", StateController.updateState);
+router.delete("/:id", StateController.deleteState);
+module.exports = router;
